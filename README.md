@@ -48,7 +48,7 @@ docs/       esquemático
 
 ## Esquemático
 
-![Esquemático da maquete](docs/esquematico.svg)
+![Esquemático da maquete](docs/esquematico.jpeg)
 
 A maquete usa componentes do kit Freenove para ESP32-WROVER. O termistor mede a temperatura
 ambiente real, e o potenciômetro soma de 0 a 200 °C a essa leitura, fazendo o papel do calor do
