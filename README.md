@@ -1,4 +1,4 @@
-# Air fryer com SLM embarcada
+# Maquete de air fryer com SLM embarcada
 
 Projeto final de SEL0630 (Parte 3, opção 5: IA/LLM embarcada para controle de um sistema físico).
 
